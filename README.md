@@ -1,0 +1,1 @@
+# how-to-install-tiny-10-on-eee-pc-1005ha
